@@ -335,7 +335,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## Support
 
 ### Contact Information
-- **Email**: support@cattle-ai.com
+- **Email**: tusharsingh2322@gmail.com
 - **Documentation**: [Online Docs](https://docs.cattle-ai.com)
 - **Issues**: [GitHub Issues](https://github.com/cattle-ai/issues)
 
@@ -372,5 +372,6 @@ A: Yes, but please review the license terms and consider proper testing for prod
 ---
 
 **Made with ❤️ for Indian Agriculture**
+
 
 *Empowering farmers with AI-powered animal recognition and comprehensive care information.*
